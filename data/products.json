@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "banner",
+    "name": "Banner",
+    "category": "produk-unggulan",
+    "img": "img1-1502346034",
+    "desc_source": "Banner untuk promosi di toko, acara, atau area usaha.",
+    "old": [
+      "banner.html"
+    ]
+  },
+  {
+    "slug": "brosur",
+    "name": "Brosur",
+    "category": "produk-unggulan",
+    "img": "img3-1502346050",
+    "desc_source": "Brosur untuk memperkenalkan produk dan layanan usaha Anda.",
+    "old": [
+      "brochure.html"
+    ],
+    "alt_slug_old": "brochure"
+  },
+  {
+    "slug": "kartu-nama",
+    "name": "Kartu Nama",
+    "category": "produk-unggulan",
+    "img": "img2-1502346049",
+    "desc_source": "Kartu nama untuk identitas dan kontak profesional.",
+    "old": [
+      "kartu-nama.html"
+    ]
+  },
+  {
+    "slug": "leaflet",
+    "name": "Leaflet",
+    "category": "produk-unggulan",
+    "img": "img5-1502346195",
+    "desc_source": "Leaflet ringkas untuk promosi dan informasi produk.",
+    "old": [
+      "leaflet.html"
+    ]
+  },
+  {
+    "slug": "x-banner",
+    "name": "X-Banner",
+    "category": "produk-unggulan",
+    "img": "img4-1502346088",
+    "desc_source": "X-banner praktis untuk promosi di dalam ruangan dan acara.",
+    "old": [
+      "x-banner.html"
+    ]
+  },
+  {
+    "slug": "megazine",
+    "name": "Megazine",
+    "category": "produk-unggulan",
+    "img": "img6-1502346207",
+    "desc_source": "Megazine untuk katalog, majalah, dan materi promosi berhalaman banyak.",
+    "old": [
+      "megazine.html"
+    ]
+  },
+  {
+    "slug": "buku-yasin",
+    "name": "Buku Yasin",
+    "category": "produk-unggulan",
+    "img": "img10-1503995359",
+    "desc_source": "Buku yasin untuk kebutuhan keagamaan, majelis, dan acara.",
+    "old": [
+      "buku-yasin.html"
+    ]
+  },
+  {
+    "slug": "paper-bag-custom",
+    "name": "Paper Bag Custom",
+    "category": "produk-unggulan",
+    "img": "img7-1503994774",
+    "desc_source": "Paper bag custom untuk kemasan dan branding toko atau usaha Anda.",
+    "old": [
+      "paper-bag-custom.html"
+    ]
+  },
+  {
+    "slug": "label-pakan-ternak",
+    "name": "Label Pakan Ternak",
+    "category": "produk-pabrik",
+    "img": null,
+    "desc_source": "Label pakan ternak untuk kemasan produk peternakan.",
+    "old": [
+      "label-pakan-ternak.html"
+    ]
+  },
+  {
+    "slug": "undangan-pernikahan",
+    "name": "Undangan Pernikahan",
+    "category": "undangan-custom",
+    "img": "img17-1503996528",
+    "img2": "img18-1503996530",
+    "desc_source": "Undangan pernikahan custom sesuai tema dan kebutuhan acara.",
+    "old": [
+      "undangan-pernikahan.html",
+      "undangan-custom.html"
+    ]
+  },
+  {
+    "slug": "papan-nama-acrylic",
+    "name": "Papan Nama Acrylic",
+    "category": "acrylic",
+    "img": "img19-1503997357",
+    "desc_source": "Papan nama acrylic untuk identitas kantor, toko, atau ruangan.",
+    "old": [
+      "papan-nama-acrylic.html",
+      "acrylic.html"
+    ]
+  }
+]

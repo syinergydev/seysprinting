@@ -1,0 +1,44 @@
+{
+  "_catatan": "Semua harga null = belum dikonfigurasi. Isi hanya dengan harga resmi Sey's Printing. Kalkulator tidak menampilkan angka bila null.",
+  "nota_ncr": {
+    "matriks": {
+      "1": {
+        "biasa": null,
+        "nomerator": null,
+        "perforasi": null,
+        "nom_perforasi": null
+      },
+      "2": {
+        "biasa": null,
+        "nomerator": null,
+        "perforasi": null,
+        "nom_perforasi": null
+      },
+      "3": {
+        "biasa": null,
+        "nomerator": null,
+        "perforasi": null,
+        "nom_perforasi": null
+      },
+      "4": {
+        "biasa": null,
+        "nomerator": null,
+        "perforasi": null,
+        "nom_perforasi": null
+      }
+    },
+    "tambahan_warna_per_rangkap": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null
+    },
+    "plat_baru": null,
+    "diskon_bertingkat": []
+  },
+  "produk_custom": {
+    "satuan_harga_per_m2": null,
+    "satuan_harga_per_pcs": null,
+    "biaya_finishing": null
+  }
+}
