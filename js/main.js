@@ -167,3 +167,18 @@
 })();
 
 (function(){var h=document.querySelector('.site-header');if(!h)return;function s(){h.classList.toggle('scrolled',scrollY>40)}addEventListener('scroll',s,{passive:true});s()})();
+
+(function(){
+var src=document.querySelector('img[src*="logo-seys"]');if(!src)return;var base=src.getAttribute('src').split('logo-seys')[0];
+document.querySelectorAll('.split').forEach(function(s){
+ var t=s.querySelector('.split-text');if(!t)return;
+ var h=(t.querySelector('h2')||{}).textContent||'',m=s.querySelector('.split-media');
+ var g=/perusahaan|distributor|pabrik/i.test(h)?['img3-1502346050','img2-1502346049','img1-1502346034']:/kemasan|paper bag/i.test(h)?['img7-1503994774','img2-1502346049','img3-1502346050']:null;
+ if(g&&m&&location.pathname.replace(/index\.html$/,'').match(/seysprinting\/$|^\/$/)){
+  s.classList.add('swiper-m');var w=document.createElement('div');w.className='swipe';w.tabIndex=0;w.setAttribute('aria-label','Contoh produk, geser ke samping');
+  g.forEach(function(n){var i=new Image();i.src=base+n+'.webp';i.alt='Contoh produk cetak';i.loading='lazy';w.appendChild(i)});m.innerHTML='';m.appendChild(w);return}
+ var body=[].filter.call(t.children,function(c){return /^(P|UL|OL|TABLE)$/.test(c.tagName)&&!c.classList.contains('eyebrow')});
+ if(!body.length||s.children.length<2)return;
+ var b=document.createElement('div');b.className='split-scroll';b.tabIndex=0;t.insertBefore(b,body[0]);body.forEach(function(c){b.appendChild(c)});s.classList.add('m50');
+});
+})();
