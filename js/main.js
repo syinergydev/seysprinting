@@ -39,7 +39,7 @@
     var dotsWrap = hero.querySelector('.dots');
     var prev = hero.querySelector('[data-prev]'), next = hero.querySelector('[data-next]');
     var pauseBtn = hero.querySelector('[data-pause]');
-    var i = 0, timer = null, userPaused = false, hovering = false, DELAY = 6500;
+    var i = 0, timer = null, userPaused = false, hovering = false, DELAY = 5000;
     slides.forEach(function (s, idx) {
       var d = document.createElement('button');
       d.type = 'button'; d.className = 'dot';
@@ -165,3 +165,5 @@
   });
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();
+
+(function(){var h=document.querySelector('.site-header');if(!h)return;function s(){h.classList.toggle('scrolled',scrollY>40)}addEventListener('scroll',s,{passive:true});s()})();
